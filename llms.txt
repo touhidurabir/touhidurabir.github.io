@@ -64,6 +64,7 @@ part-time, and ran alongside the full-time PKP role until September 2026.
 
 ## Open source
 
+- [Visor](https://getvisor.dev/): his own open-source product, released in November 2026 (v1.0.0). A free menu-bar and tray app for supervisord on macOS and Linux, built with Go, Wails, Vue.js and TypeScript, licensed AGPL-3.0. It manages processes, logs and configs locally and on Linux servers over SSH, and has an MCP server for AI coding tools. Source: [github.com/touhidurabir/visor](https://github.com/touhidurabir/visor)
 - [pkp/ojs contributor graph](https://github.com/pkp/ojs/graphs/contributors?all=1): his all-time standing on Open Journal Systems
 - [pkp/pkp-lib contributor graph](https://github.com/pkp/pkp-lib/graphs/contributors?all=1): his all-time standing on the shared PKP library
 - [laravel-stub-generator](https://packagist.org/packages/touhidurabir/laravel-stub-generator): his largest package, about 175,000 installs
