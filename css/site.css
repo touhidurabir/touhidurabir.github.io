@@ -379,6 +379,19 @@ strong { color: var(--text); font-weight: 600; }
 @media (min-width: 900px) {
   .hero-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 4rem; }
 }
+.hero-flag {
+  display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem;
+  padding: 0.3rem 0.8rem 0.3rem 0.35rem; border: 1px solid var(--line-strong); border-radius: 999px;
+  font-size: 0.85rem; font-weight: 500; color: var(--muted);
+  transition: border-color 0.25s, color 0.25s;
+}
+.hero-flag:hover { border-color: var(--accent-fg); color: var(--text); }
+.hero-flag-tag {
+  background: var(--accent-soft); color: var(--accent-fg); font-weight: 600;
+  border-radius: 999px; padding: 0.05rem 0.55rem;
+}
+.hero-flag svg { width: 0.9em; height: 0.9em; flex: none; transition: transform 0.25s var(--ease); }
+.hero-flag:hover svg { transform: translateX(3px); }
 .hero-kicker {
   font-weight: 600;
   color: var(--muted);
@@ -586,7 +599,16 @@ strong { color: var(--text); font-weight: 600; }
   .bento { grid-template-columns: repeat(12, 1fr); }
   .bento .span-7 { grid-column: span 7; }
   .bento .span-5 { grid-column: span 5; }
+  .bento .span-12 { grid-column: 1 / -1; }
+  .feature { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2.5rem; align-items: center; }
 }
+/* the featured product card: copy beside a screenshot, stacked on narrow screens */
+.feature-media {
+  display: block; margin-top: 1.5rem;
+  border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+}
+@media (min-width: 900px) { .feature-media { margin-top: 0; } }
+.feature-media img { width: 100%; height: auto; display: block; }
 .card-tag {
   display: inline-block;
   font-size: 0.85rem;
@@ -893,10 +915,10 @@ footer.site-foot a:hover { color: var(--accent-fg); }
 @media (pointer: coarse) {
   .theme-toggle, .nav-toggle { width: 44px; height: 44px; }
   .brand, a.link-arrow, .rotator-toggle, .pkg a, .site-foot a, .tl-head h3 a,
-  .contact-email, .os-cell a, .entry-org a, .deflist .t a, .pl-name a { position: relative; }
+  .contact-email, .os-cell a, .entry-org a, .deflist .t a, .pl-name a, .card h3 a, .hero-flag { position: relative; }
   .brand::before, a.link-arrow::before, .rotator-toggle::before, .pkg a::before,
   .site-foot a::before, .tl-head h3 a::before, .contact-email::before,
-  .os-cell a::before, .entry-org a::before, .deflist .t a::before, .pl-name a::before {
+  .os-cell a::before, .entry-org a::before, .deflist .t a::before, .pl-name a::before, .card h3 a::before, .hero-flag::before {
     content: "";
     position: absolute;
     left: 50%;
